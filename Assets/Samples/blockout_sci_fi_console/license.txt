@@ -1,0 +1,11 @@
+Model Information:
+* title:	Blockout Sci Fi Console
+* source:	https://sketchfab.com/3d-models/blockout-sci-fi-console-81320e6817bc4ea0b888f7e266d98a50
+* author:	t.flores (https://sketchfab.com/t.flores)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Blockout Sci Fi Console" (https://sketchfab.com/3d-models/blockout-sci-fi-console-81320e6817bc4ea0b888f7e266d98a50) by t.flores (https://sketchfab.com/t.flores) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)

@@ -1,0 +1,59 @@
+fileFormatVersion: 2
+guid: d7d787435d64cc74b96366692c7848f9
+ScriptedImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 2
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 11500000, guid: 715df9372183c47e389bb6e19fbc3b52, type: 3}
+  editorImportSettings:
+    generateSecondaryUVSet: 0
+  importSettings:
+    nodeNameMethod: 1
+    animationMethod: 2
+    generateMipMaps: 1
+    texturesReadable: 0
+    defaultMinFilterMode: 9729
+    defaultMagFilterMode: 9729
+    anisotropicFilterLevel: 1
+  instantiationSettings:
+    mask: -1
+    layer: 0
+    skinUpdateWhenOffscreen: 1
+    lightIntensityFactor: 1
+    sceneObjectCreation: 2
+  assetDependencies:
+  - type: 0
+    originalUri: Assets\Samples\sci_fi_-_tablet\scene.bin
+    assetPath: Assets\Samples\sci_fi_-_tablet\scene.bin
+  - type: 1
+    originalUri: Assets\Samples\sci_fi_-_tablet\textures\tablet_baseColor.png
+    assetPath: Assets\Samples\sci_fi_-_tablet\textures\tablet_baseColor.png
+  - type: 1
+    originalUri: Assets\Samples\sci_fi_-_tablet\textures\tablet_metallicRoughness.png
+    assetPath: Assets\Samples\sci_fi_-_tablet\textures\tablet_metallicRoughness.png
+  - type: 1
+    originalUri: Assets\Samples\sci_fi_-_tablet\textures\tablet_emissive.jpeg
+    assetPath: Assets\Samples\sci_fi_-_tablet\textures\tablet_emissive.jpeg
+  - type: 1
+    originalUri: Assets\Samples\sci_fi_-_tablet\textures\tablet_normal.jpeg
+    assetPath: Assets\Samples\sci_fi_-_tablet\textures\tablet_normal.jpeg
+  - type: 1
+    originalUri: Assets\Samples\sci_fi_-_tablet\textures\material_baseColor.png
+    assetPath: Assets\Samples\sci_fi_-_tablet\textures\material_baseColor.png
+  - type: 1
+    originalUri: Assets\Samples\sci_fi_-_tablet\textures\material_metallicRoughness.png
+    assetPath: Assets\Samples\sci_fi_-_tablet\textures\material_metallicRoughness.png
+  - type: 1
+    originalUri: Assets\Samples\sci_fi_-_tablet\textures\material_emissive.jpeg
+    assetPath: Assets\Samples\sci_fi_-_tablet\textures\material_emissive.jpeg
+  - type: 1
+    originalUri: Assets\Samples\sci_fi_-_tablet\textures\material_normal.jpeg
+    assetPath: Assets\Samples\sci_fi_-_tablet\textures\material_normal.jpeg
+  reportItems:
+  - type: 2
+    code: 20
+    messages:
+    - KHR_materials_specular

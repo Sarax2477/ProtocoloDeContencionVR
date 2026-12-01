@@ -1,0 +1,11 @@
+Model Information:
+* title:	Futuristic Biometric Access Scanner
+* source:	https://sketchfab.com/3d-models/futuristic-biometric-access-scanner-b9b9e0f2402d41398553c0dd6c0b706c
+* author:	zainaumer.ar (https://sketchfab.com/zainaumer.ar)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Futuristic Biometric Access Scanner" (https://sketchfab.com/3d-models/futuristic-biometric-access-scanner-b9b9e0f2402d41398553c0dd6c0b706c) by zainaumer.ar (https://sketchfab.com/zainaumer.ar) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)

@@ -1,0 +1,11 @@
+Model Information:
+* title:	T-Virus
+* source:	https://sketchfab.com/3d-models/t-virus-53e8aa2e37914a04a19959e00d2d7a80
+* author:	AmrTi70 (https://sketchfab.com/amrTi70)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "T-Virus" (https://sketchfab.com/3d-models/t-virus-53e8aa2e37914a04a19959e00d2d7a80) by AmrTi70 (https://sketchfab.com/amrTi70) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)

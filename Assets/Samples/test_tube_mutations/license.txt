@@ -1,0 +1,8 @@
+Model Information:
+* title:	Test Tube (Mutations)
+* source:	https://sketchfab.com/3d-models/test-tube-mutations-96785b6fa4324a498bc46860e2bbc49c
+* author:	Michael V (https://sketchfab.com/bossdeff)
+
+Model License:
+* license type:	SKETCHFAB Standard (https://sketchfab.com/licenses)
+* requirements:	Under basic restrictions, use worldwide, on all types of media, commercially or not, and in all types of derivative works
